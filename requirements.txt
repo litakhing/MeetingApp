@@ -1,0 +1,9 @@
+faster-whisper>=1.0.0
+flask>=2.0.0
+flask-socketio>=5.0.0
+eventlet>=0.30.0
+torch>=2.0.0
+
+# For GPU acceleration, install CUDA-enabled PyTorch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# (or cu118 / cu121 depending on your CUDA driver)
